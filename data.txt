@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming industries. It enables automation and decision
+making. 
+Machine learning is a subset of AI that focuses on data-driven models. 
+Deep learning uses neural networks and large datasets. 
+AI is used in healthcare, finance, and autonomous vehicles. 
